@@ -1,0 +1,16 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+app/build
+*.apk
+*.ap_
+*.aab
+
+# 安装包只走 GitHub Releases，不进仓库
+update/*.apk
